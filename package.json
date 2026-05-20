@@ -1,0 +1,9 @@
+{
+  "name": "agent-runtime",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Runnable demos for building an agent daemon around CLI agents",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
